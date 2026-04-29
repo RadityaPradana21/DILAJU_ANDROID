@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "853572598972",
+    "project_id": "dilaju-database",
+    "storage_bucket": "dilaju-database.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:853572598972:android:06b0e34cd6984b976464b9",
+        "android_client_info": {
+          "package_name": "com.example.dilaju"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "853572598972-ufphdjhmd4cb1nim7p48s8tlagbp1ru3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.dilaju",
+            "certificate_hash": "935a61f6ce0a8b15312f5a484e86a919f0467559"
+          }
+        },
+        {
+          "client_id": "853572598972-61mut6unu28d859u78v9aa8q8nulka4d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVY6QaXl5IX7y5qrOnvsAmujg3LrKol3c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "853572598972-61mut6unu28d859u78v9aa8q8nulka4d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

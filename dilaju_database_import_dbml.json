@@ -1,0 +1,604 @@
+{
+  "users": [
+    {
+      "uid": "admin_001",
+      "name": "Admin DILAJU",
+      "email": "admin@dilaju.com",
+      "photoUrl": "https://example.com/admin.jpg",
+      "role": "admin",
+      "totalPoints": 0,
+      "quizzesCompleted": 0,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "uid": "user_001",
+      "name": "Ahmad Wijaya",
+      "email": "ahmad@gmail.com",
+      "photoUrl": "https://example.com/user1.jpg",
+      "role": "user",
+      "totalPoints": 150,
+      "quizzesCompleted": 5,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "uid": "user_002",
+      "name": "Siti Nurhaliza",
+      "email": "siti@gmail.com",
+      "photoUrl": "https://example.com/user2.jpg",
+      "role": "user",
+      "totalPoints": 280,
+      "quizzesCompleted": 9,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "uid": "user_003",
+      "name": "Budi Santoso",
+      "email": "budi@gmail.com",
+      "photoUrl": "https://example.com/user3.jpg",
+      "role": "user",
+      "totalPoints": 320,
+      "quizzesCompleted": 11,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "uid": "user_004",
+      "name": "Diana Putri",
+      "email": "diana@gmail.com",
+      "photoUrl": "https://example.com/user4.jpg",
+      "role": "user",
+      "totalPoints": 195,
+      "quizzesCompleted": 7,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "uid": "user_005",
+      "name": "Eko Prasetyo",
+      "email": "eko@gmail.com",
+      "photoUrl": "https://example.com/user5.jpg",
+      "role": "user",
+      "totalPoints": 410,
+      "quizzesCompleted": 14,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "modules": [
+    {
+      "id": "module_0",
+      "title": "Pengetahuan Dasar Lalu Lintas",
+      "subtitle": "Konsep rambu, marka, dan perilaku aman",
+      "order": 0,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "module_1",
+      "title": "Rambu Lalu Lintas & Marka Jalan",
+      "subtitle": "Rambu larangan, perintah, dan penunjuk",
+      "order": 1,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "module_2",
+      "title": "Prioritas & Persimpangan",
+      "subtitle": "Aturan prioritas kendaraan di konflik jalur",
+      "order": 2,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "module_3",
+      "title": "Kondisi/Cuaca Khusus",
+      "subtitle": "Teknik aman saat hujan, malam, dan kabut",
+      "order": 3,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "module_4",
+      "title": "Keselamatan Berkendara",
+      "subtitle": "Defensive driving dan manajemen risiko",
+      "order": 4,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "module_5",
+      "title": "Hukum & Sanksi",
+      "subtitle": "Pelanggaran, denda, serta etika hukum berkendara",
+      "order": 5,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "module_6",
+      "title": "Etika Berkendara & Komunitas",
+      "subtitle": "Sikap saling menghormati dan budaya tertib",
+      "order": 6,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "materials": [
+    {
+      "id": "mat_0_0",
+      "moduleId": "module_0",
+      "title": "Materi 1: Pengenalan Dasar",
+      "content": "Lalu lintas adalah sistem pergerakan kendaraan, pejalan kaki, dan pengguna jalan lainnya di jalan raya. Tujuannya adalah untuk menciptakan ketertiban, keselamatan, dan kelancaran dalam berlalu lintas.",
+      "quizQuestion": "Apa tujuan utama dari aturan lalu lintas?",
+      "quizOptions": [
+        "Menciptakan ketertiban, keselamatan, dan kelancaran",
+        "Mempercepat perjalanan kendaraan",
+        "Mengurangi jumlah kendaraan di jalan",
+        "Memudahkan polisi mengatur lalu lintas"
+      ],
+      "quizCorrectIndex": 0,
+      "order": 0,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "mat_0_1",
+      "moduleId": "module_0",
+      "title": "Materi 2: Jenis Rambu Lalu Lintas",
+      "content": "Rambu lalu lintas dibagi menjadi 3 kategori utama: rambu peringatan (berbentuk segitiga), rambu larangan (lingkaran dengan garis diagonal), dan rambu perintah/perintah (bulat atau persegi).",
+      "quizQuestion": "Apa bentuk dari rambu peringatan?",
+      "quizOptions": [
+        "Segitiga",
+        "Lingkaran",
+        "Persegi",
+        "Segi delapan"
+      ],
+      "quizCorrectIndex": 0,
+      "order": 1,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "mat_0_2",
+      "moduleId": "module_0",
+      "title": "Materi 3: Marka Jalan",
+      "content": "Marka jalan adalah tanda yang berada di permukaan jalan atau di atas permukaan jalan yang meliputi peralatan atau tanda yang membentuk garis membujur, garis melintang, garis serong, garis zig-zag, dan lainnya.",
+      "quizQuestion": "Marka jalan putih putus-putus artinya?",
+      "quizOptions": [
+        "Dilarang mendahului",
+        "Boleh mendahului",
+        "Harus berhenti",
+        "Area pejalan kaki"
+      ],
+      "quizCorrectIndex": 1,
+      "order": 2,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "mat_0_3",
+      "moduleId": "module_0",
+      "title": "Materi 4: Safety Driving",
+      "content": "Safety driving adalah teknik mengemudi yang aman dengan memperhatikan kondisi jalan, cuaca, dan pengguna jalan lainnya. Prinsip utama adalah defensive driving - selalu siap mengantisipasi bahaya.",
+      "quizQuestion": "Apa prinsip utama dari safety driving?",
+      "quizOptions": [
+        "Kecepatan tinggi",
+        "Defensive driving",
+        "Menghindari semua kendaraan",
+        "Fokus pada GPS"
+      ],
+      "quizCorrectIndex": 1,
+      "order": 3,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "mat_0_4",
+      "moduleId": "module_0",
+      "title": "Materi 5: Etika Berkendara",
+      "content": "Etika berkendara mencakup sikap saling menghormati, memberikan prioritas pada pejalan kaki, tidak menggunakan klakson secara berlebihan, dan mematuhi aturan lalu lintas dengan kesadaran penuh.",
+      "quizQuestion": "Sikap yang benar saat di persimpangan?",
+      "quizOptions": [
+        "Menerobos lampu merah",
+        "Menunggu lampu hijau",
+        "Menggunakan klakson terus-menerus",
+        "Mendahului dari kiri"
+      ],
+      "quizCorrectIndex": 1,
+      "order": 4,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "mat_1_0",
+      "moduleId": "module_1",
+      "title": "Materi 1: Rambu Larangan",
+      "content": "Rambu larangan adalah rambu yang melarang melakukan sesuatu. Bentuknya lingkaran dengan garis diagonal merah. Contoh: larangan belok kiri, larangan masuk, larangan parkir.",
+      "quizQuestion": "Apa arti rambu lingkaran dengan garis diagonal?",
+      "quizOptions": [
+        "Wajib berhenti",
+        "Larangan",
+        "Peringatan",
+        "Perintah"
+      ],
+      "quizCorrectIndex": 1,
+      "order": 0,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "mat_1_1",
+      "moduleId": "module_1",
+      "title": "Materi 2: Rambu Perintah",
+      "content": "Rambu perintah adalah rambu yang memerintahkan untuk melakukan sesuatu. Bentuknya bulat atau persegi dengan warna biru. Contoh: wajib lurus, wajib belok kanan.",
+      "quizQuestion": "Warna rambu perintah adalah?",
+      "quizOptions": [
+        "Merah",
+        "Kuning",
+        "Biru",
+        "Hijau"
+      ],
+      "quizCorrectIndex": 2,
+      "order": 1,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "mat_1_2",
+      "moduleId": "module_1",
+      "title": "Materi 3: Rambu Peringatan",
+      "content": "Rambu peringatan adalah rambu yang memberi peringatan tentang bahaya di depan. Bentuknya segitiga dengan warna kuning. Contoh: peringatan tikungan, peringatan lintasan kereta.",
+      "quizQuestion": "Bentuk rambu peringatan adalah?",
+      "quizOptions": [
+        "Segitiga",
+        "Lingkaran",
+        "Persegi",
+        "Segi delapan"
+      ],
+      "quizCorrectIndex": 0,
+      "order": 2,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "rewards": [
+    {
+      "id": 1,
+      "name": "Voucher Belanja 50K",
+      "description": "Voucher belanja senilai Rp 50.000 untuk toko mitra DILAJU",
+      "points": 500,
+      "stock": 10,
+      "imageUrl": "https://example.com/voucher50k.jpg",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Voucher Belanja 100K",
+      "description": "Voucher belanja senilai Rp 100.000 untuk toko mitra DILAJU",
+      "points": 1000,
+      "stock": 5,
+      "imageUrl": "https://example.com/voucher100k.jpg",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 3,
+      "name": "E-Toll 25K",
+      "description": "Saldo E-Toll senilai Rp 25.000",
+      "points": 750,
+      "stock": 15,
+      "imageUrl": "https://example.com/etoll25k.jpg",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 4,
+      "name": "E-Toll 50K",
+      "description": "Saldo E-Toll senilai Rp 50.000",
+      "points": 1500,
+      "stock": 8,
+      "imageUrl": "https://example.com/etoll50k.jpg",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 5,
+      "name": "Helm Safety Standard",
+      "description": "Helm dengan standar SNI untuk keselamatan berkendara",
+      "points": 2000,
+      "stock": 3,
+      "imageUrl": "https://example.com/helm.jpg",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 6,
+      "name": "Jaket Safety",
+      "description": "Jaket safety dengan reflektor untuk berkendara malam",
+      "points": 2500,
+      "stock": 2,
+      "imageUrl": "https://example.com/jaket.jpg",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "leaderboard": [
+    {
+      "id": 1,
+      "period": "Weekly-April-2026",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "period": "Monthly-April-2026",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "user_modules": [
+    {
+      "userId": "user_001",
+      "moduleId": "module_0",
+      "status": "In Progress",
+      "startedAt": "2024-01-01T00:00:00Z",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "userId": "user_001",
+      "moduleId": "module_1",
+      "status": "Completed",
+      "startedAt": "2024-01-01T00:00:00Z",
+      "completedAt": "2024-01-01T00:00:00Z",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "userId": "user_002",
+      "moduleId": "module_0",
+      "status": "Completed",
+      "startedAt": "2024-01-01T00:00:00Z",
+      "completedAt": "2024-01-01T00:00:00Z",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "userId": "user_002",
+      "moduleId": "module_1",
+      "status": "In Progress",
+      "startedAt": "2024-01-01T00:00:00Z",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "userId": "user_003",
+      "moduleId": "module_0",
+      "status": "Completed",
+      "startedAt": "2024-01-01T00:00:00Z",
+      "completedAt": "2024-01-01T00:00:00Z",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "user_materials": [
+    {
+      "userId": "user_001",
+      "materialId": "mat_0_0",
+      "isRead": true,
+      "readAt": "2024-01-01T00:00:00Z",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "userId": "user_001",
+      "materialId": "mat_0_1",
+      "isRead": true,
+      "readAt": "2024-01-01T00:00:00Z",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "userId": "user_001",
+      "materialId": "mat_0_2",
+      "isRead": false,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "userId": "user_001",
+      "materialId": "mat_0_3",
+      "isRead": false,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "userId": "user_001",
+      "materialId": "mat_0_4",
+      "isRead": false,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "userId": "user_002",
+      "materialId": "mat_0_0",
+      "isRead": true,
+      "readAt": "2024-01-01T00:00:00Z",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "userId": "user_002",
+      "materialId": "mat_0_1",
+      "isRead": true,
+      "readAt": "2024-01-01T00:00:00Z",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "userId": "user_002",
+      "materialId": "mat_0_2",
+      "isRead": true,
+      "readAt": "2024-01-01T00:00:00Z",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "userId": "user_002",
+      "materialId": "mat_0_3",
+      "isRead": true,
+      "readAt": "2024-01-01T00:00:00Z",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "userId": "user_002",
+      "materialId": "mat_0_4",
+      "isRead": true,
+      "readAt": "2024-01-01T00:00:00Z",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "user_rewards": [
+    {
+      "userId": "user_001",
+      "rewardId": 1,
+      "redeemedAt": "2024-01-01T00:00:00Z",
+      "status": "Completed",
+      "verifiedAt": "2024-01-01T00:00:00Z",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "userId": "user_002",
+      "rewardId": 2,
+      "redeemedAt": "2024-01-01T00:00:00Z",
+      "status": "Pending",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "userId": "user_003",
+      "rewardId": 3,
+      "redeemedAt": "2024-01-01T00:00:00Z",
+      "status": "Verified",
+      "verifiedAt": "2024-01-01T00:00:00Z",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "quiz_results": [
+    {
+      "id": 1,
+      "userId": "user_001",
+      "moduleId": "module_0",
+      "materialId": "mat_0_0",
+      "selectedIndex": 0,
+      "correctIndex": 0,
+      "gain": 30,
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "userId": "user_001",
+      "moduleId": "module_0",
+      "materialId": "mat_0_1",
+      "selectedIndex": 2,
+      "correctIndex": 0,
+      "gain": 5,
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 3,
+      "userId": "user_001",
+      "moduleId": "module_0",
+      "materialId": "mat_0_2",
+      "selectedIndex": 1,
+      "correctIndex": 1,
+      "gain": 30,
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 4,
+      "userId": "user_002",
+      "moduleId": "module_0",
+      "materialId": "mat_0_0",
+      "selectedIndex": 0,
+      "correctIndex": 0,
+      "gain": 30,
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 5,
+      "userId": "user_002",
+      "moduleId": "module_0",
+      "materialId": "mat_0_1",
+      "selectedIndex": 0,
+      "correctIndex": 0,
+      "gain": 30,
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 6,
+      "userId": "user_002",
+      "moduleId": "module_0",
+      "materialId": "mat_0_2",
+      "selectedIndex": 1,
+      "correctIndex": 1,
+      "gain": 30,
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 7,
+      "userId": "user_002",
+      "moduleId": "module_0",
+      "materialId": "mat_0_3",
+      "selectedIndex": 1,
+      "correctIndex": 1,
+      "gain": 30,
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 8,
+      "userId": "user_002",
+      "moduleId": "module_0",
+      "materialId": "mat_0_4",
+      "selectedIndex": 0,
+      "correctIndex": 1,
+      "gain": 5,
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 9,
+      "userId": "user_003",
+      "moduleId": "module_1",
+      "materialId": "mat_1_0",
+      "selectedIndex": 1,
+      "correctIndex": 1,
+      "gain": 30,
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 10,
+      "userId": "user_003",
+      "moduleId": "module_1",
+      "materialId": "mat_1_1",
+      "selectedIndex": 2,
+      "correctIndex": 2,
+      "gain": 30,
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 11,
+      "userId": "user_003",
+      "moduleId": "module_1",
+      "materialId": "mat_1_2",
+      "selectedIndex": 0,
+      "correctIndex": 0,
+      "gain": 30,
+      "createdAt": "2024-01-01T00:00:00Z"
+    }
+  ]
+}

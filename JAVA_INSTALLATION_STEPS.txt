@@ -1,0 +1,82 @@
+===============================================
+JAVA JDK INSTALLATION STEPS
+===============================================
+
+PROBLEM:
+'keytool' is not recognized as an internal or external command
+
+SOLUTION:
+Install Java JDK and set environment variables
+
+STEP 1: DOWNLOAD JAVA JDK
+-------------------------
+Option 1: Oracle JDK
+- Go to: https://www.oracle.com/java/technologies/downloads/
+- Download Java JDK 17 or JDK 21 (LTS versions)
+- Select Windows x64 Installer
+
+Option 2: OpenJDK (Recommended)
+- Go to: https://adoptium.net/
+- Download Eclipse Temurin JDK 17 or JDK 21
+- Select Windows x64 Installer
+
+STEP 2: INSTALL JAVA JDK
+------------------------
+1. Run the installer you downloaded
+2. Follow the installation wizard
+3. Note the installation location (usually: C:\Program Files\Java\jdk-17.x.x_x)
+4. Complete the installation
+
+STEP 3: SET ENVIRONMENT VARIABLES
+---------------------------------
+1. Right-click "This PC" → Properties → Advanced system settings
+2. Click "Environment Variables"
+3. In "System variables", click "New"
+4. Variable name: JAVA_HOME
+5. Variable value: C:\Program Files\Java\jdk-17.x.x_x (adjust to your version)
+6. Click "OK"
+
+STEP 4: UPDATE PATH
+------------------
+1. In "System variables", find "Path"
+2. Click "Edit"
+3. Click "New"
+4. Add: %JAVA_HOME%\bin
+5. Click "OK" on all windows
+
+STEP 5: VERIFY INSTALLATION
+----------------------------
+Open NEW Command Prompt and run:
+java -version
+javac -version
+keytool
+
+STEP 6: GENERATE SHA-1 KEY
+--------------------------
+Open Command Prompt as Administrator and run:
+keytool -list -v -keystore "%USERPROFILE%\.android\debug.keystore" -alias androiddebugkey -storepass android -keypass android
+
+STEP 7: ADD SHA-1 TO FIREBASE
+-----------------------------
+1. Copy the SHA-1 certificate fingerprint from the output
+2. Firebase Console → Project Settings → Your apps → Android app
+3. Click "Add SHA certificate fingerprint"
+4. Paste SHA-1 → Click "Save"
+
+TROUBLESHOOTING:
+---------------
+If keytool still not found:
+- Restart Command Prompt after setting environment variables
+- Check if JAVA_HOME is set correctly: echo %JAVA_HOME%
+- Manually add to PATH: set PATH=%PATH%;C:\Program Files\Java\jdk-17.x.x_x\bin
+
+If debug.keystore doesn't exist:
+keytool -genkey -v -keystore "%USERPROFILE%\.android\debug.keystore" -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 -storepass android -keypass android
+
+===============================================
+AFTER JAVA JDK IS INSTALLED:
+=============================
+1. Continue with DILAJU Android app setup
+2. Run: flutter pub get
+3. Run: flutter run -d pixel_4_xl
+===============================================

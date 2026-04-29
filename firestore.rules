@@ -1,0 +1,67 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return signedIn()
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    // User profile document, owner can read/update own data.
+    match /users/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+      allow create: if isOwner(uid);
+      allow update: if isOwner(uid) || isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // Learning modules and materials are read-only for normal users.
+    match /modules/{moduleId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+
+      match /materials/{materialId} {
+        allow read: if signedIn();
+        allow write: if isAdmin();
+
+        match /quizzes/{quizId} {
+          allow read: if signedIn();
+          allow write: if isAdmin();
+        }
+      }
+    }
+
+    // Quiz result can be created by owner, admin can review.
+    match /quizResults/{resultId} {
+      allow read: if isAdmin() || (signedIn() && request.auth.uid == resource.data.userId);
+      allow create: if signedIn() && request.auth.uid == request.resource.data.userId;
+      allow update, delete: if isAdmin();
+    }
+
+    // Reward catalog managed by admin only.
+    match /rewards/{rewardId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    // Reward redemptions can be created by owner and reviewed by admin.
+    match /redemptions/{redemptionId} {
+      allow read: if isAdmin() || (signedIn() && request.auth.uid == resource.data.userId);
+      allow create: if signedIn() && request.auth.uid == request.resource.data.userId;
+      allow update, delete: if isAdmin();
+    }
+
+    // Leaderboard is public-read for signed users, write by server/admin.
+    match /leaderboard/{entryId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+  }
+}
